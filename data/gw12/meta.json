@@ -1,7 +1,7 @@
 {
  "gw": 12,
- "captured_at": "2026-11-27T22:44:18.355088+00:00",
- "players": 674,
+ "captured_at": "2026-12-01T02:16:12.924777+00:00",
+ "players": 675,
  "fixtures": 380,
  "leagues": [
   {
@@ -20,5 +20,6 @@
    "missing": 0,
    "role": "secondary"
   }
- ]
+ ],
+ "final": true
 }
